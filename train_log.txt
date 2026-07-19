@@ -1,0 +1,4 @@
+Fused feature matrix: (11500, 203)
+
+=== TABLE 4: Binary classification, 5-fold CV, fused features ===
+  Logistic Regression          acc=0.9739+-0.0023  f1=0.9335  auc=0.9945   (1s elapsed)
